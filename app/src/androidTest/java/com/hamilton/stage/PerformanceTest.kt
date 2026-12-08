@@ -4,6 +4,12 @@ import android.content.Intent
 import android.os.SystemClock
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
+import androidx.compose.ui.ExperimentalComposeUiApi
+import androidx.compose.ui.platform.ViewRootForTest
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.SemanticsNode
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.getOrNull
 import com.hamilton.stage.content.StageLoadState
 import com.hamilton.stage.performance.*
 import com.hamilton.stage.platform.LaunchActivity
@@ -39,6 +45,32 @@ class PerformanceTest {
         instrumentation.runOnMainSync { director.chooseYear(if(director.ui.yearIndex==0)1 else 0);director.chooseYear(0);director.stopPerformance() }
         return director
     }
+    @OptIn(ExperimentalComposeUiApi::class)
+    @Test fun exitButtonClosesPlayingStage() {
+        val roots = mutableListOf<ViewRootForTest>()
+        val previous = ViewRootForTest.onViewCreatedCallback
+        instrumentation.runOnMainSync {
+            ViewRootForTest.onViewCreatedCallback = { root -> previous?.invoke(root); roots.add(root) }
+        }
+        try {
+            val director = launch()
+            instrumentation.runOnMainSync { director.select("Hamilton") }
+            await { director.ui.phase == PerformancePhase.PLAYING }
+            fun findButton(node: SemanticsNode): SemanticsNode? {
+                val text = node.config.getOrNull(SemanticsProperties.Text)
+                if (text?.any { it.text == "退出应用" } == true && SemanticsActions.OnClick in node.config) return node
+                return node.children.firstNotNullOfOrNull(::findButton)
+            }
+            await(5000) {
+                roots.firstNotNullOfOrNull { findButton(it.semanticsOwner.rootSemanticsNode) }
+                    ?.config?.getOrNull(SemanticsActions.OnClick)?.action?.invoke() == true
+            }
+            await(5000) { director.closed && PerformanceSystem.active == null && !StageLoadState.ready }
+        } finally {
+            instrumentation.runOnMainSync { ViewRootForTest.onViewCreatedCallback = previous }
+        }
+    }
+
     @Test fun dwellRequires750msAndResetsOnNewCharacter(){
         val hover=HoverTransition()
         hover.update("Burr",1000)

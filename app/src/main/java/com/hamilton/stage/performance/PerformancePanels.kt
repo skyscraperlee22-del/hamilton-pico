@@ -6,6 +6,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.*
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -23,6 +24,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.pico.spatial.ui.design.Text
 import com.pico.spatial.ui.foundation.gesture.detectSpatialDragGesture
+import com.pico.spatial.ui.platform.containers.closeStage
+import kotlinx.coroutines.launch
 import kotlin.math.*
 
 private val Gold=Color(0xFFE9C583)
@@ -32,6 +35,7 @@ private val Theater=Color(0xE617110B)
 
 @Composable
 fun YearPanel(director:PerformanceDirector) {
+    val scope = rememberCoroutineScope()
     val ui=director.ui
     val context=LocalContext.current
     val density=LocalDensity.current
@@ -55,7 +59,19 @@ fun YearPanel(director:PerformanceDirector) {
             }
         }
         val title=ui.years.getOrNull(ui.yearIndex)?.title?:"纽约 · 革命初遇"
-        Text(title,color=Cream,fontSize=23.sp,textAlign=TextAlign.Center,modifier=Modifier.padding(top=8.dp))
+        Box(Modifier.fillMaxWidth().weight(1f).padding(horizontal=16.dp), contentAlignment=Alignment.Center) {
+            Text(title, color=Cream, fontSize=23.sp, textAlign=TextAlign.Center)
+            val shape = RoundedCornerShape(16.dp)
+            Box(
+                Modifier.align(Alignment.CenterEnd).clip(shape)
+                    .border(1.dp, Gold.copy(alpha=.55f), shape)
+                    .clickable(role=Role.Button) { scope.launch { closeStage() } }
+                    .sizeIn(minWidth=140.dp, minHeight=48.dp),
+                contentAlignment=Alignment.Center
+            ) {
+                Text("退出应用", color=Cream, fontSize=23.sp)
+            }
+        }
     }
 }
 

@@ -2,13 +2,14 @@
 
 走进低多边形音乐剧舞台，穿梭六个年份，与角色互动，聆听演唱选段。
 
-这是面向 PICO Spatial SDK 的原生 Android Full Space 粉丝作品。包名 `com.hamilton.stage`，当前版本 `1.7.4`（versionCode 13）。
+这是面向 PICO Spatial SDK 的原生 Android Full Space 粉丝作品。包名 `com.hamilton.stage`，当前版本 `1.7.5`（versionCode 14）。
 
 ![应用图标](icon.png)
 
 ## 体验与功能
 
 - 1776、1780、1781、1789、1791、1800 六个时间点；拖拽舞台上方时间轴，吸附切换年份与人物站位。
+- 点击年份栏右下方的「退出应用」即可关闭舞台。
 - 14 位 low-poly 角色、31 个角色演唱选段交互。
 - 注视或手柄指向人物，悬停 750ms 显示胶囊姓名卡；点击人物或姓名卡后，Hamilton 走近、转向观众并开始演唱。
 - 演唱取景、嘴部动画、人物简介，以及对齐当前演唱组的中英双语字幕；走动和准备期间隐藏字幕。
@@ -27,12 +28,12 @@
 
 ## 安装与兼容性
 
-安装包在本仓库 Releases 发布，歌词与音频修订版见 [v1.7.4](https://github.com/skyscraperlee22-del/hamilton-pico/releases/tag/v1.7.4)。版本面向支持 Spatial SDK 6.1 的 PICO OS 6 开发环境，Android API 35、ARM64。并非面向所有旧 PICO 系统的通用 VR 包。
+安装包在本仓库 Releases 发布，本版见 [v1.7.5](https://github.com/skyscraperlee22-del/hamilton-pico/releases/tag/v1.7.5)。版本面向支持 Spatial SDK 6.1 的 PICO OS 6 开发环境，Android API 35、ARM64。并非面向所有旧 PICO 系统的通用 VR 包。
 
 提供的是开发体验用 debug APK，不是应用商店签名发行包。保留 Android 原有签名验证；若已有不同签名版本，需要按系统提示处理安装冲突。
 
 ```bash
-adb install -r Hamilton-PICO-v1.7.4.apk
+adb install -r Hamilton-PICO-v1.7.5.apk
 adb shell am start -n com.hamilton.stage/.platform.LaunchActivity
 ```
 
