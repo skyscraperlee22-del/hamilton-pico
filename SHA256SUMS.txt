@@ -1,2 +1,3 @@
 ce3c480cd748335aec1e61da8b184ceb1a34f2279c6af276880d183b7de330ae  Hamilton-PICO-v1.7.2.apk
 a9a999adc852e9d1687d8ece4ed095704ad6f9dba949772f22ffd5b8e53aaa78  Hamilton-PICO-v1.7.3.apk
+3a8d817c3dd3a3aea6bae10afce794a7c699ed7b4dc180c31ac3d29a30f2093d  Hamilton-PICO-v1.7.4.apk

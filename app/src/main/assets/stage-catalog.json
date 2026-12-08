@@ -283,7 +283,7 @@
             "id": "1776-laurens",
             "song": "Aaron Burr, Sir",
             "file": "audio/1776-laurens.m4a",
-            "duration": 13.4,
+            "duration": 8.3,
             "singers": [
               "Laurens"
             ],
@@ -305,18 +305,6 @@
                 "end": 8.3,
                 "en": "Two pints o’ Sam Adams, but I’m workin’ on three, uh",
                 "zh": "两品脱塞缪尔·亚当斯啤酒下肚，第三杯也快了"
-              },
-              {
-                "start": 8.3,
-                "end": 10.5,
-                "en": "Those redcoats don’t want it with me",
-                "zh": "那些红衣兵可不想惹我"
-              },
-              {
-                "start": 10.5,
-                "end": 13.4,
-                "en": "’Cause I will pop-chick-a pop these cops ’til I’m free!",
-                "zh": "我要砰砰几枪撂倒这些兵，直到赢得自由！"
               }
             ]
           }
@@ -352,7 +340,7 @@
             "id": "1776-lafayette",
             "song": "Aaron Burr, Sir",
             "file": "audio/1776-lafayette.m4a",
-            "duration": 11.7,
+            "duration": 5.8,
             "singers": [
               "Lafayette"
             ],
@@ -368,30 +356,6 @@
                 "end": 5.8,
                 "en": "The Lancelot of the revolutionary set",
                 "zh": "革命者中的兰斯洛特骑士"
-              },
-              {
-                "start": 5.8,
-                "end": 8.3,
-                "en": "I came from afar just to say bonsoir",
-                "zh": "我远道而来，只为道一声晚安"
-              },
-              {
-                "start": 8.3,
-                "end": 9.7,
-                "en": "Tell the king “Casse-toi!”",
-                "zh": "告诉国王：“滚蛋！”"
-              },
-              {
-                "start": 9.7,
-                "end": 10.55,
-                "en": "Who’s the best?",
-                "zh": "谁最棒？"
-              },
-              {
-                "start": 10.55,
-                "end": 11.7,
-                "en": "C’est moi!",
-                "zh": "就是我！"
               }
             ]
           }
@@ -427,7 +391,7 @@
             "id": "1776-mulligan",
             "song": "Aaron Burr, Sir",
             "file": "audio/1776-mulligan.m4a",
-            "duration": 12.5,
+            "duration": 2.6,
             "singers": [
               "Mulligan"
             ],
@@ -443,36 +407,6 @@
                 "end": 2.6,
                 "en": "I am Hercules Mulligan",
                 "zh": "我就是赫拉克勒斯·穆里根"
-              },
-              {
-                "start": 2.6,
-                "end": 3.5,
-                "en": "Up in it, lovin’ it",
-                "zh": "乐在其中，爱极了这一切"
-              },
-              {
-                "start": 3.5,
-                "end": 5.9,
-                "en": "Yes, I heard ya mother said “Come again?”",
-                "zh": "我听见你妈说：“再来一次？”"
-              },
-              {
-                "start": 6.6,
-                "end": 9.25,
-                "en": "Lock up ya daughters and horses, of course",
-                "zh": "当然，把你们的女儿和马都关好"
-              },
-              {
-                "start": 9.25,
-                "end": 10.7,
-                "en": "It’s hard to have intercourse",
-                "zh": "想做爱可真难"
-              },
-              {
-                "start": 10.7,
-                "end": 12.5,
-                "en": "Over four sets of corsets",
-                "zh": "隔着四层紧身衣"
               }
             ]
           }
@@ -919,7 +853,7 @@
             "id": "1780-hamilton",
             "song": "Helpless",
             "file": "audio/1780-hamilton.m4a",
-            "duration": 19.6,
+            "duration": 11.6,
             "singers": [
               "Hamilton"
             ],
@@ -947,24 +881,6 @@
                 "end": 11.6,
                 "en": "A couple of college credits and my top-notch brain",
                 "zh": "一点大学学分，和一颗顶尖的脑袋"
-              },
-              {
-                "start": 11.6,
-                "end": 14.5,
-                "en": "Insane, your family brings out a different side of me",
-                "zh": "真不可思议，你家人让我显露出不同的一面"
-              },
-              {
-                "start": 14.5,
-                "end": 17.4,
-                "en": "Peggy confides in me, Angelica tried to take a bite of me",
-                "zh": "佩姬向我倾诉，安吉莉卡还想咬我一口"
-              },
-              {
-                "start": 17.4,
-                "end": 19.6,
-                "en": "No stress, my love for you is never in doubt",
-                "zh": "别担心，我对你的爱从不动摇"
               }
             ]
           }
@@ -1544,92 +1460,44 @@
             "id": "1781-lafayette",
             "song": "Guns and Ships",
             "file": "audio/1781-lafayette.m4a",
-            "duration": 17.4,
+            "duration": 7.7,
             "singers": [
               "Lafayette"
             ],
             "cues": [
               {
-                "start": 0,
-                "end": 1.3,
-                "en": "I’m takin’ this horse by the reins",
-                "zh": "我勒住缰绳，驾驭这匹战马"
-              },
-              {
-                "start": 1.3,
-                "end": 2.7,
-                "en": "Makin’ redcoats redder with bloodstains",
-                "zh": "让鲜血把红衣兵的军服染得更红"
-              },
-              {
-                "start": 2.7,
-                "end": 3.3,
-                "en": "Lafayette!",
-                "zh": "拉法耶特！"
-              },
-              {
-                "start": 3.3,
-                "end": 4.9,
-                "en": "And I’m never gonna stop until I make ’em drop",
-                "zh": "不把他们打倒，我绝不停手"
-              },
-              {
-                "start": 4.9,
-                "end": 6.5,
-                "en": "And burn ’em up and scatter their remains, I’m",
-                "zh": "将他们烧尽，扬散残骸，我就是——"
-              },
-              {
-                "start": 6.5,
-                "end": 7.1,
-                "en": "Lafayette!",
-                "zh": "拉法耶特！"
-              },
-              {
-                "start": 7.1,
-                "end": 9.1,
-                "en": "Watch me engagin’ em! Escapin’ em! Enragin’ em! I’m—",
-                "zh": "看我迎击他们！甩脱他们！激怒他们！我就是——"
-              },
-              {
-                "start": 9.1,
-                "end": 9.7,
-                "en": "Lafayette!",
-                "zh": "拉法耶特！"
-              },
-              {
-                "start": 9.7,
-                "end": 11.05,
+                "start": 0.0,
+                "end": 1.35,
                 "en": "I go to France for more funds",
                 "zh": "我去法国争取更多军费"
               },
               {
-                "start": 11.05,
-                "end": 11.65,
+                "start": 1.35,
+                "end": 1.95,
                 "en": "Lafayette!",
                 "zh": "拉法耶特！"
               },
               {
-                "start": 11.65,
-                "end": 12.5,
+                "start": 1.95,
+                "end": 2.8,
                 "en": "I come back with more",
                 "zh": "归来时带回更多的——"
               },
               {
-                "start": 12.5,
-                "end": 13.7,
+                "start": 2.8,
+                "end": 4.0,
                 "en": "Guns and ships",
                 "zh": "枪炮和战舰"
               },
               {
-                "start": 13.7,
-                "end": 15.1,
+                "start": 4.0,
+                "end": 5.4,
                 "en": "And so the balance shifts",
                 "zh": "战局的天平就此倾斜"
               },
               {
-                "start": 15.1,
-                "end": 17.4,
+                "start": 5.4,
+                "end": 7.7,
                 "en": "We rendezvous with Rochambeau, consolidate their gifts",
                 "zh": "我们与罗尚博会师，整合法国带来的援助"
               }
@@ -1841,7 +1709,7 @@
             "id": "1781-mulligan",
             "song": "Yorktown (The World Turned Upside Down)",
             "file": "audio/1781-mulligan.m4a",
-            "duration": 22,
+            "duration": 10.1,
             "singers": [
               "Mulligan"
             ],
@@ -1869,30 +1737,6 @@
                 "end": 10.1,
                 "en": "I’m runnin’ with the Sons of Liberty and I am lovin’ it!",
                 "zh": "我和自由之子并肩行动，而且乐在其中！"
-              },
-              {
-                "start": 10.1,
-                "end": 12.6,
-                "en": "See, that’s what happens when you’re up against the ruffians",
-                "zh": "瞧，惹上我们这帮狠角色，就是这个下场"
-              },
-              {
-                "start": 12.6,
-                "end": 15.1,
-                "en": "We in the shit now, somebody gotta shovel it!",
-                "zh": "眼下陷在这堆烂事里，总得有人把它铲干净！"
-              },
-              {
-                "start": 15.1,
-                "end": 17.6,
-                "en": "Hercules Mulligan, I need no introduction",
-                "zh": "赫拉克勒斯·穆里根，我无需介绍"
-              },
-              {
-                "start": 17.6,
-                "end": 20,
-                "en": "When you knock me down I get the fuck back up again!",
-                "zh": "你把我打倒，我他妈照样再站起来！"
               }
             ]
           }
@@ -2324,119 +2168,41 @@
             "id": "1791-hamilton",
             "song": "Say No to This",
             "file": "audio/1791-hamilton.m4a",
-            "duration": 27,
+            "duration": 8.6,
             "singers": [
               "Maria",
               "Hamilton"
             ],
             "cues": [
               {
-                "start": 0,
-                "end": 0.7,
-                "en": "Hey",
-                "zh": "嘿"
-              },
-              {
-                "start": 0.7,
-                "end": 1.4,
-                "en": "Hey?",
-                "zh": "嘿？"
-              },
-              {
-                "start": 1.4,
-                "end": 3.1,
+                "start": 0.0,
+                "end": 1.7,
                 "en": "That’s when I began to pray",
                 "zh": "就在那时，我开始祈祷"
               },
               {
-                "start": 3.1,
-                "end": 4.8,
+                "start": 1.7,
+                "end": 3.4,
                 "en": "Lord, show me how to",
                 "zh": "上帝，请告诉我该如何"
               },
               {
-                "start": 4.8,
-                "end": 6.8,
+                "start": 3.4,
+                "end": 5.4,
                 "en": "Say no to this",
                 "zh": "拒绝这一切"
+              },
+              {
+                "start": 5.4,
+                "end": 6.8,
+                "en": "I don’t know how to",
+                "zh": "我不知道该如何"
               },
               {
                 "start": 6.8,
-                "end": 8.2,
-                "en": "I don’t know how to",
-                "zh": "我不知道该如何"
-              },
-              {
-                "start": 8.2,
-                "end": 10,
+                "end": 8.6,
                 "en": "Say no to this",
                 "zh": "拒绝这一切"
-              },
-              {
-                "start": 10,
-                "end": 12.6,
-                "en": "But my God, she looks so helpless",
-                "zh": "可天哪，她看起来那么无助"
-              },
-              {
-                "start": 12.6,
-                "end": 14.7,
-                "en": "And her body’s saying: Hell, yes",
-                "zh": "她的身体却在说：当然愿意"
-              },
-              {
-                "start": 14.7,
-                "end": 15.5,
-                "en": "Whoa…",
-                "zh": "噢……"
-              },
-              {
-                "start": 15.5,
-                "end": 17,
-                "en": "Show me how to",
-                "zh": "告诉我该如何"
-              },
-              {
-                "start": 17,
-                "end": 18.8,
-                "en": "Say no to this",
-                "zh": "拒绝这一切"
-              },
-              {
-                "start": 18.8,
-                "end": 20.3,
-                "en": "I don’t know how to",
-                "zh": "我不知道该如何"
-              },
-              {
-                "start": 20.3,
-                "end": 22,
-                "en": "Say no to this",
-                "zh": "拒绝这一切"
-              },
-              {
-                "start": 22,
-                "end": 23.6,
-                "en": "In my mind, I’m tryin’ to go",
-                "zh": "心里却想离开"
-              },
-              {
-                "start": 23.6,
-                "end": 24.4,
-                "en": "Go, go, go",
-                "zh": "走，走，走！"
-              },
-              {
-                "start": 24.4,
-                "end": 26,
-                "en": "Then her mouth is on mine",
-                "zh": "她的唇贴上了我"
-              },
-              {
-                "start": 26,
-                "end": 27,
-                "en": "And I don’t say…",
-                "zh": "我没说……"
               }
             ]
           }
@@ -2572,7 +2338,7 @@
             "id": "1791-jamesreynolds",
             "song": "Say No to This",
             "file": "audio/1791-jamesreynolds.m4a",
-            "duration": 25,
+            "duration": 9.3,
             "singers": [
               "JamesReynolds"
             ],
@@ -2594,36 +2360,6 @@
                 "end": 9.3,
                 "en": "In the pockets of people like me down on their luck",
                 "zh": "放进像我这样倒霉之人的口袋"
-              },
-              {
-                "start": 9.3,
-                "end": 12.4,
-                "en": "You see, that was my wife who you decided to…",
-                "zh": "您要知道，您下手的对象是我妻子……"
-              },
-              {
-                "start": 13,
-                "end": 16,
-                "en": "Uh-oh, you made the wrong sucker a cuckold",
-                "zh": "哦，你给错人戴绿帽了"
-              },
-              {
-                "start": 16,
-                "end": 19.1,
-                "en": "So time to pay the piper for the pants you unbuckled",
-                "zh": "裤腰带既然解了，现在就该付账"
-              },
-              {
-                "start": 19.1,
-                "end": 22,
-                "en": "And hey, you can keep seein’ my whore wife",
-                "zh": "嘿，你还可以继续找我那荡妇老婆"
-              },
-              {
-                "start": 22,
-                "end": 25,
-                "en": "If the price is right; if not, I’m telling your wife",
-                "zh": "价钱合适就行，否则我就告诉你妻子"
               }
             ]
           }

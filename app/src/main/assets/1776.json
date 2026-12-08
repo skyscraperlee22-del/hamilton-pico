@@ -52,7 +52,7 @@
       "bounds": {
         "min": [
           -0.6153596019744874,
-          1.4305114759416426e-8,
+          1.4305114759416426e-08,
           -0.5192862749099731
         ],
         "max": [
@@ -157,7 +157,7 @@
       "bounds": {
         "min": [
           -0.6153596043586731,
-          -1.5497207961345794e-9,
+          -1.5497207961345794e-09,
           -0.3399999439716339
         ],
         "max": [
@@ -228,7 +228,7 @@
       "bounds": {
         "min": [
           -0.6153597235679626,
-          -1.5497207961345794e-9,
+          -1.5497207961345794e-09,
           -0.30000004172325134
         ],
         "max": [
@@ -327,7 +327,7 @@
       "bounds": {
         "min": [
           -0.5968987345695496,
-          -1.7344952141229442e-9,
+          -1.7344952141229442e-09,
           -0.29100003838539124
         ],
         "max": [
@@ -434,7 +434,7 @@
       "bounds": {
         "min": [
           -0.6276665925979614,
-          -6.1422587016579655e-9,
+          -6.1422587016579655e-09,
           -0.5296720266342163
         ],
         "max": [
@@ -447,7 +447,7 @@
         "id": "1776-lafayette",
         "song": "Aaron Burr, Sir",
         "file": "audio/1776-lafayette.m4a",
-        "duration": 11.7,
+        "duration": 5.8,
         "singers": [
           "Lafayette"
         ],
@@ -463,30 +463,6 @@
             "end": 5.8,
             "en": "The Lancelot of the revolutionary set",
             "zh": "革命者中的兰斯洛特骑士"
-          },
-          {
-            "start": 5.8,
-            "end": 8.3,
-            "en": "I came from afar just to say bonsoir",
-            "zh": "我远道而来，只为道一声晚安"
-          },
-          {
-            "start": 8.3,
-            "end": 9.7,
-            "en": "Tell the king “Casse-toi!”",
-            "zh": "告诉国王：“滚蛋！”"
-          },
-          {
-            "start": 9.7,
-            "end": 10.55,
-            "en": "Who’s the best?",
-            "zh": "谁最棒？"
-          },
-          {
-            "start": 10.55,
-            "end": 11.7,
-            "en": "C’est moi!",
-            "zh": "就是我！"
           }
         ]
       }
@@ -509,7 +485,7 @@
       "bounds": {
         "min": [
           -0.6153596043586731,
-          2.1755695023273347e-9,
+          2.1755695023273347e-09,
           -0.5192862153053284
         ],
         "max": [
@@ -522,7 +498,7 @@
         "id": "1776-laurens",
         "song": "Aaron Burr, Sir",
         "file": "audio/1776-laurens.m4a",
-        "duration": 13.4,
+        "duration": 8.3,
         "singers": [
           "Laurens"
         ],
@@ -544,18 +520,6 @@
             "end": 8.3,
             "en": "Two pints o’ Sam Adams, but I’m workin’ on three, uh",
             "zh": "两品脱塞缪尔·亚当斯啤酒下肚，第三杯也快了"
-          },
-          {
-            "start": 8.3,
-            "end": 10.5,
-            "en": "Those redcoats don’t want it with me",
-            "zh": "那些红衣兵可不想惹我"
-          },
-          {
-            "start": 10.5,
-            "end": 13.4,
-            "en": "’Cause I will pop-chick-a pop these cops ’til I’m free!",
-            "zh": "我要砰砰几枪撂倒这些兵，直到赢得自由！"
           }
         ]
       }
@@ -591,7 +555,7 @@
         "id": "1776-mulligan",
         "song": "Aaron Burr, Sir",
         "file": "audio/1776-mulligan.m4a",
-        "duration": 12.5,
+        "duration": 2.6,
         "singers": [
           "Mulligan"
         ],
@@ -607,36 +571,6 @@
             "end": 2.6,
             "en": "I am Hercules Mulligan",
             "zh": "我就是赫拉克勒斯·穆里根"
-          },
-          {
-            "start": 2.6,
-            "end": 3.5,
-            "en": "Up in it, lovin’ it",
-            "zh": "乐在其中，爱极了这一切"
-          },
-          {
-            "start": 3.5,
-            "end": 5.9,
-            "en": "Yes, I heard ya mother said “Come again?”",
-            "zh": "我听见你妈说：“再来一次？”"
-          },
-          {
-            "start": 6.6,
-            "end": 9.25,
-            "en": "Lock up ya daughters and horses, of course",
-            "zh": "当然，把你们的女儿和马都关好"
-          },
-          {
-            "start": 9.25,
-            "end": 10.7,
-            "en": "It’s hard to have intercourse",
-            "zh": "想做爱可真难"
-          },
-          {
-            "start": 10.7,
-            "end": 12.5,
-            "en": "Over four sets of corsets",
-            "zh": "隔着四层紧身衣"
           }
         ]
       }
@@ -659,7 +593,7 @@
       "bounds": {
         "min": [
           -0.6153594255447388,
-          2.1755695023273347e-9,
+          2.1755695023273347e-09,
           -0.28830569982528687
         ],
         "max": [
@@ -771,7 +705,7 @@
       "bounds": {
         "min": [
           -0.6153594851493835,
-          -6.541609565147155e-8,
+          -6.541609565147155e-08,
           -0.3250000476837158
         ],
         "max": [
